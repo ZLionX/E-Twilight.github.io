@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script async src="../js/analytics.js"></script>
+    <title>Biblioteca | E-Twilight</title>
+    
+    <!--links-->
+    <link rel="stylesheet" href="../css/style.css?v=5">
+    <link rel="stylesheet" href="../css/biblioteca.css?v=8">
+    <link rel="stylesheet" href="../css/movil.css?v=2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Sora:wght@400;600;700&display=swap">
+</head>
+
+<body>
+    <main>
+        <section class="portada-pagina">
+            <header class="header">
+            <div class="header-right">
+                <img src="../img/Inicio/logo.png" alt="logo">
+                <p>E-Twilight</p>
+            </div>
+            <nav class="header-center">
+                <a class="text-header" href="../index.html">
+                    <img src="../img/Inicio/svg/house-solid-full.svg" alt="">
+                    <p>Inicio</p>
+                </a>
+                <a class="text-header" href="proyectos.html">
+                    <img src="../img/Inicio/svg/folder-open-solid-full.svg" alt="">
+                    <p>Proyectos</p>
+                </a>
+                <a class="text-header" href="biblioteca.html" aria-current="page">
+                    <img src="../img/Inicio/svg/image-solid-full.svg" alt="">
+                    <p>Biblioteca</p>
+                </a>
+                <a class="text-header" href="comunidad.html">
+                    <img src="../img/Inicio/svg/users-solid-full.svg" alt="">
+                    <p>Comunidad</p>
+                </a>
+            </nav>
+            <div class="header-left">
+                <a class="social-link" href="https://www.instagram.com/encantos.twilight/" aria-label="Instagram">
+                    <img src="../img/redes/instagram-brands-solid-full.svg" alt="">
+                </a>
+                <a class="social-link" href="https://www.tiktok.com/@encantostwilight0?_r=1&_t=ZS-9Bp4BJ0KET9" aria-label="TikTok">
+                    <img src="../img/redes/tiktok-brands-solid-full.svg" alt="">
+                </a>
+                <a class="social-link" href="https://discord.gg/z9MwnJR7J6" aria-label="Discord">
+                    <img src="../img/redes/discord-brands-solid-full.svg" alt="">
+                </a>
+            </div>
+            </header>
+            <div class="text-presentacion">
+                <h1>Biblioteca</h1>
+                <p>Conoce a los personajes de nuestras historias y explora sus bocetos y obras.</p>
+            </div>
+        </section>
+
+        <section class="biblioteca" aria-label="Biblioteca creativa">
+            <input class="control-biblioteca" type="radio" name="vista-biblioteca" id="vista-personajes" checked>
+            <input class="control-biblioteca" type="radio" name="vista-biblioteca" id="vista-galeria">
+
+            <nav class="biblioteca-pestanas" aria-label="Secciones de la biblioteca">
+                <label for="vista-personajes">Personajes</label>
+                <label for="vista-galeria">Galería</label>
+            </nav>
+
+            <section class="biblioteca-panel panel-personajes" aria-labelledby="titulo-personajes">
+                <div class="biblioteca-titulo">
+                    <span aria-hidden="true"></span>
+                    <h2 id="titulo-personajes">Personajes</h2>
+                    <span aria-hidden="true"></span>
+                </div>
+
+                <div class="biblioteca-grid grid-personajes">
+                    <article class="biblioteca-card" data-categoria="protagonista">
+                        <div class="biblioteca-imagen" role="img" aria-label="Silueta de Yarein">
+                            <img class="personaje-yarein" src="../img/galeria/personajes/sileuta.png" alt="" loading="lazy">
+                        </div>
+                        <div class="biblioteca-card-info">
+                            <span class="biblioteca-etiqueta">Yarein</span>
+                            <p class="biblioteca-descripcion">Una chica con un fuerte problema de temperamento. Es fría y un poco sádica, pero en el fondo solo busca hacer amigos.</p>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card" data-categoria="aliada">
+                        <div class="biblioteca-imagen" role="img" aria-label="Silueta de Clay">
+                            <img class="personaje-clay" src="../img/galeria/personajes/Silueta_hombre.png" alt="" loading="lazy">
+                        </div>
+                        <div class="biblioteca-card-info">
+                            <span class="biblioteca-etiqueta">Clay</span>
+                            <p class="biblioteca-descripcion">Es demasiado expresivo y muy emocional, pero es quien le da esa alegría al equipo, incluso en los momentos más tristes.</p>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card" data-categoria="antagonista">
+                        <div class="biblioteca-imagen" role="img" aria-label="Silueta de Lion">
+                            <img class="personaje-lion" src="../img/galeria/personajes/Silueta_hombre.png" alt="" loading="lazy">
+                        </div>
+                        <div class="biblioteca-card-info">
+                            <span class="biblioteca-etiqueta">lion</span>
+                            <p class="biblioteca-descripcion">No existe más determinación para no querer cambiar y hacer nuevos cambios que este personaje. Su vida es muy solitaria, o al menos así es como él se siente.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="biblioteca-panel panel-galeria" aria-labelledby="titulo-galeria">
+                <div class="biblioteca-titulo">
+                    <span aria-hidden="true"></span>
+                    <h2 id="titulo-galeria">Galería</h2>
+                    <span aria-hidden="true"></span>
+                </div>
+
+                <div class="biblioteca-grid grid-galeria">
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/Awelir.png" alt="Boceto de Awelir" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/boceto_01.png" alt="Boceto 1" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/boceto_02.png" alt="Boceto 2" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/boceto_03.png" alt="Boceto 3" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/boceto_04.png" alt="Boceto 4" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/boceto_05.png" alt="Boceto 5" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/boceto_06.jpg" alt="Boceto 6" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/carga.gif" alt="Boceto de pantalla de carga" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/circuito.gif" alt="Boceto de circuito mágico" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/circuito_activar.gif" alt="Boceto de activación del circuito mágico" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/circuito_inicio.gif" alt="Boceto del inicio del conjuro" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/circuito_proceso.gif" alt="Boceto del conjuro en proceso" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/circuito_todo.gif" alt="Animación completa del circuito mágico" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/manga.png" alt="Boceto de sesión de aprendizaje" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/mundo.png" alt="Boceto del mundo real" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/mural.png" alt="Mural de bocetos a lápiz" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/ojos.png" alt="Boceto de ojos duales" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/Portada.png" alt="Boceto de portada" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/portada_emi.png" alt="Boceto de portada de Emi" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/sie.png" alt="Boceto de Sie" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                    <article class="biblioteca-card tarjeta-galeria" data-tipo="boceto">
+                        <img class="biblioteca-imagen" src="../img/galeria/bocetos/simbolo.png" alt="Boceto de un símbolo" loading="lazy">
+                        <div class="galeria-superposicion">
+                            <span class="biblioteca-etiqueta">Boceto</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </section>
+
+        <aside class="biblioteca-contacto" aria-labelledby="titulo-biblioteca-contacto">
+            <span class="biblioteca-contacto-icono" aria-hidden="true">🎨</span>
+            <div class="biblioteca-contacto-texto">
+                <h2 id="titulo-biblioteca-contacto">¿Dibujas o escribes?</h2>
+                <p>Si quieres aportar arte o fichas de personajes, avísanos en la comunidad.</p>
+            </div>
+            <a class="biblioteca-contacto-boton" href="https://discord.com/users/1560825101421776966">Discord <span aria-hidden="true"> ›</span></a>
+        </aside>
+
+        <footer class="footer">
+            <div class="footer-contenido">
+                <div class="footer-marca">
+                    <img src="../img/Inicio/logo.png" alt="E-Twilight">
+                    <div>
+                        <p class="footer-nombre">E-TWILIGHT</p>
+                        <p class="footer-lema">Creando, compartiendo e inspirando.</p>
+                    </div>
+                </div>
+                <div class="footer-redes">
+                    <div class="footer-iconos">
+                        <a href="https://www.youtube.com/@e-twilight" aria-label="YouTube">
+                            <img src="../img/redes/youtube-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://www.instagram.com/encantos.twilight/" aria-label="Instagram">
+                            <img src="../img/redes/instagram-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://www.tiktok.com/@encantostwilight0?_r=1&_t=ZS-9Bp4BJ0KET9" aria-label="TikTok">
+                            <img src="../img/redes/tiktok-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://discord.gg/z9MwnJR7J6" aria-label="Discord">
+                            <img src="../img/redes/discord-brands-solid-full.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>

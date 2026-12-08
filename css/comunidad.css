@@ -1,0 +1,416 @@
+.comunidad-portada{
+    min-height: 0;
+    display: block;
+    padding: 8rem clamp(1.5rem, 6vw, 4rem) 1rem;
+    background:
+        radial-gradient(ellipse at 18% 0%, rgba(128, 82, 214, 0.18), transparent 48%),
+        var(--fondo);
+}
+
+.comunidad-portada .text-presentacion{
+    position: static;
+    max-width: 58rem;
+    margin: 0 auto;
+}
+
+.comunidad-portada .text-presentacion h1{
+    font-size: clamp(2.4rem, 3vw, 3.3rem);
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+}
+
+.comunidad-portada .text-presentacion h1 span{
+    color: #a56be8;
+}
+
+.comunidad-portada .text-presentacion p{
+    max-width: 31rem;
+    margin: 0.65rem 0 0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.comunidad-contenido{
+    width: min(calc(100% - 2rem), 58rem);
+    flex: 1;
+    margin: 0 auto;
+    padding: 1rem 0 3rem;
+}
+
+.publicar-formulario{
+    display: grid;
+    gap: 0.65rem;
+    padding: 1.2rem;
+    border: 1px solid #8052d6;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #1b1430, #151023 72%);
+    box-shadow: 0 0 22px rgba(128, 82, 214, 0.12);
+}
+
+.publicar-formulario h2{
+    margin: 0 0 0.1rem;
+    color: #c9a8ff;
+    font-family: "Sora", system-ui, sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.publicar-formulario h2 span{
+    color: #c084fc;
+}
+
+.publicar-campos{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.6rem;
+}
+
+.publicar-formulario input,
+.publicar-formulario select,
+.publicar-formulario textarea{
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    border: 1px solid rgba(128, 82, 214, 0.4);
+    border-radius: 12px;
+    color: var(--texto-principal);
+    background: #100b1b;
+    font: inherit;
+    font-size: 0.9rem;
+}
+
+.publicar-formulario input,
+.publicar-formulario select{
+    min-height: 2.6rem;
+    padding: 0.6rem 0.8rem;
+}
+
+.publicar-formulario textarea{
+    min-height: 5.2rem;
+    resize: vertical;
+    padding: 0.75rem 0.8rem;
+    line-height: 1.5;
+}
+
+.publicar-formulario input::placeholder,
+.publicar-formulario textarea::placeholder{
+    color: #81768f;
+    opacity: 1;
+}
+
+.publicar-formulario input:focus-visible,
+.publicar-formulario select:focus-visible,
+.publicar-formulario textarea:focus-visible{
+    border-color: #c084fc;
+    outline: 2px solid rgba(192, 132, 252, 0.3);
+    outline-offset: 1px;
+}
+
+.publicar-pie{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    color: #b7a4e8;
+    font-size: 0.8rem;
+}
+
+.publicar-boton{
+    min-width: 5.6rem;
+    min-height: 2.4rem;
+    padding: 0.55rem 1rem;
+    border: 0;
+    border-radius: 999px;
+    color: #fff;
+    background: linear-gradient(110deg, #7626dc, #9b5cf2);
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.publicar-boton:not(:disabled):hover{
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(128, 82, 214, 0.4);
+}
+
+.publicar-boton:disabled{
+    color: #b7a4e8;
+    background: #292044;
+    cursor: not-allowed;
+}
+
+.publicar-boton:focus-visible,
+.publicacion-accion:focus-visible,
+.respuesta-boton:focus-visible{
+    outline: 2px solid #d8c6ff;
+    outline-offset: 3px;
+}
+
+.publicar-estado{
+    margin: 0.75rem 0 0;
+    color: #d8c6ff;
+    font-size: 0.9rem;
+}
+
+.publicar-estado:empty{
+    display: none;
+}
+
+.publicaciones{
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.publicaciones-vacias{
+    margin: 0;
+    padding: 1.5rem;
+    border: 1px dashed rgba(128, 82, 214, 0.4);
+    border-radius: 18px;
+    color: #b7a4e8;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.publicacion{
+    padding: 1.1rem;
+    border: 1px solid rgba(128, 82, 214, 0.35);
+    border-radius: 19px;
+    background: linear-gradient(145deg, #1b1430, #151023 72%);
+}
+
+.publicacion-encabezado{
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.publicacion-avatar{
+    width: 2.2rem;
+    height: 2.2rem;
+    flex: 0 0 2.2rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #fff;
+    background: linear-gradient(135deg, #7626dc, #9b5cf2);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.publicacion-autor{
+    min-width: 0;
+    display: grid;
+    gap: 0.1rem;
+}
+
+.publicacion-autor strong{
+    overflow: hidden;
+    color: var(--texto-principal);
+    font-size: 0.9rem;
+    text-overflow: ellipsis;
+}
+
+.publicacion-autor time{
+    color: #b7a4e8;
+    font-size: 0.75rem;
+}
+
+.publicacion-tipo{
+    margin-left: auto;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    color: #d7c6ff;
+    background: rgba(128, 82, 214, 0.18);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.publicacion-texto{
+    margin: 0.8rem 0 0.9rem;
+    color: var(--texto-principal);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.publicacion-acciones{
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.publicacion-accion{
+    min-height: 1.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid rgba(128, 82, 214, 0.3);
+    border-radius: 999px;
+    color: #d7c6ff;
+    background: rgba(16, 11, 27, 0.55);
+    font: inherit;
+    font-size: 0.75rem;
+}
+
+button.publicacion-accion{
+    cursor: pointer;
+}
+
+button.publicacion-accion:hover,
+button.publicacion-accion[aria-pressed="true"]{
+    border-color: #a56be8;
+    color: #fff;
+    background: rgba(128, 82, 214, 0.25);
+}
+
+.respuestas-panel{
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 0.8rem;
+    padding: 0.8rem;
+    border-left: 2px solid rgba(128, 82, 214, 0.5);
+}
+
+.respuestas-panel[hidden]{
+    display: none;
+}
+
+.respuestas-lista{
+    display: grid;
+    gap: 0.65rem;
+}
+
+.respuesta{
+    padding: 0.75rem;
+    border: 1px solid rgba(128, 82, 214, 0.25);
+    border-radius: 12px;
+    background: rgba(16, 11, 27, 0.55);
+}
+
+.respuesta-encabezado{
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.respuesta-encabezado strong{
+    color: var(--texto-principal);
+    font-size: 0.85rem;
+}
+
+.respuesta-encabezado time{
+    color: #b7a4e8;
+    font-size: 0.7rem;
+}
+
+.respuesta p{
+    margin: 0.4rem 0 0;
+    color: var(--texto-principal);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.respuesta-formulario{
+    display: grid;
+    gap: 0.55rem;
+}
+
+.respuesta-formulario input,
+.respuesta-formulario textarea{
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    border: 1px solid rgba(128, 82, 214, 0.4);
+    border-radius: 10px;
+    padding: 0.6rem 0.75rem;
+    color: var(--texto-principal);
+    background: #100b1b;
+    font: inherit;
+    font-size: 0.85rem;
+}
+
+.respuesta-formulario textarea{
+    min-height: 4.2rem;
+    resize: vertical;
+}
+
+.respuesta-formulario input:focus-visible,
+.respuesta-formulario textarea:focus-visible{
+    border-color: #c084fc;
+    outline: 2px solid rgba(192, 132, 252, 0.3);
+    outline-offset: 1px;
+}
+
+.respuesta-pie{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.respuesta-estado{
+    margin: 0;
+    color: #d8c6ff;
+    font-size: 0.8rem;
+}
+
+.respuesta-estado:empty{
+    display: none;
+}
+
+.respuesta-boton{
+    min-height: 2rem;
+    padding: 0.45rem 0.8rem;
+    border: 0;
+    border-radius: 999px;
+    color: #fff;
+    background: linear-gradient(110deg, #7626dc, #9b5cf2);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.respuesta-boton:disabled{
+    color: #b7a4e8;
+    background: #292044;
+    cursor: not-allowed;
+}
+
+.publicar-boton,
+.publicacion-accion,
+.respuesta-boton{
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.respuesta-boton:not(:disabled):hover{
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(128, 82, 214, 0.35);
+}
+
+.solo-lectores{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+@media (prefers-reduced-motion: reduce){
+    .publicar-boton,
+    .publicacion-accion,
+    .respuesta-boton{
+        transition: none;
+    }
+}
