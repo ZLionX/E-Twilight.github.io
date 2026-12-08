@@ -1,291 +1,194 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">      <!--Caracteres-->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!--Responsive en dispositivos-->
-    <meta name="description" content="Proyecto creativo multimedia: videojuegos, manga, doblaje y comunidad artística.">        <!--Seo-->
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">        <!--Evita que adivine el archivo-->
-    <meta http-equiv="X-Frame-Options" content="DENY">          <!--Evita iframes externos-->
-    <meta http-equiv="Referrer-Policy" content="no-referrer">   <!--No envía información de origen a otros sitios-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script async src="js/analytics.js"></script>
 
-
-    <title>E-Twilight - Página Principal</title>
-
-
-    <!-- Style -->
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">     <!--Tipo de texto-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">    <!--Redes sociales-->
-    <link rel="icon" href="assets/main/logo_Twilight.png" type="Imagen/png">      <!--Icono del Titulo-->
-
-
-    <!-- Script -->
-    <script src="js/main.js" defer></script>
-    <script src="js/english.js" defer></script>
-
-    <!-- Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8YP540Y26"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){window.dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-T8YP540Y26');
-    </script>
-
-   <!-- Microsoft Clarity -->
-   <script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "vpyrhu7ne5");
-   </script>
-
-   <!-- Google Tag Manager -->
-    <script>
-        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-        })(window,document,'script','dataLayer','GTM-NBVP9736');
-    </script>
+    <!--links-->
+    <link rel="stylesheet" href="css/style.css?v=5">
+    <link rel="stylesheet" href="css/inicio.css?v=7">
+    <link rel="stylesheet" href="css/movil.css?v=2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Sora:wght@400;600;700&display=swap">
+    <title>Menu</title>
 </head>
+
 <body>
-
-    <!-- Google Tag Manager (noscript) -->
-    <noscript>
-    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NBVP9736"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe>
-    </noscript>
-
-    <!-- Language Selector -->
-    <nav>
-        <select class="language-selector" aria-label="Select language" id="languageSelector">
-            <option value="es">Español</option>
-            <option value="en">English</option>
-        </select>
-    </nav>
-
-    <!-- Intro Animation -->
-    <div id="intro">
-        <h1 class="logo-intro">E-TWILIGHT</h1>
-    </div>
-
-    <!-- Main Content -->
     <main>
-        
-        <!-- Header -->
-        <section class="hero-section">
-            <header class="hero">
-                <div class="retro-grid"></div>
-                <div class="avatar">
-                    <img src="assets/main/logo_Twilight.png" alt="E-Twilight Logo">
+        <section class="portada">
+            <header class="header">
+                <div class="header-right">
+                    <img src="img/Inicio/logo.png" alt="logo">
+                    <p>E-Twilight</p>
                 </div>
-                <h1 class="title">E-TWILIGHT</h1>
-                <p class="subtitle" data-lang="subtitle">Dulce y letal, como un consuelo que llega tarde</p>
+                <nav class="header-center">
+                    <a class="text-header" href="index.html" aria-current="page">
+                        <img src="img/Inicio/svg/house-solid-full.svg" alt="">
+                        <p>Inicio</p>
+                    </a>
+                    <a class="text-header" href="html/proyectos.html">
+                        <img src="img/Inicio/svg/folder-open-solid-full.svg" alt="">
+                        <p>Proyectos</p>
+                    </a>
+                    <a class="text-header" href="html/biblioteca.html">
+                        <img src="img/Inicio/svg/image-solid-full.svg" alt="">
+                        <p>Biblioteca</p>
+                    </a>
+                    <a class="text-header" href="html/comunidad.html">
+                        <img src="img/Inicio/svg/users-solid-full.svg" alt="">
+                        <p>Comunidad</p>
+                    </a>
+                </nav>
+                <div class="header-left">
+                    <a class="social-link" href="https://www.instagram.com/encantos.twilight/" aria-label="Instagram">
+                        <img src="img/redes/instagram-brands-solid-full.svg" alt="">
+                    </a>
+                    <a class="social-link" href="https://www.tiktok.com/@encantostwilight0?_r=1&_t=ZS-9Bp4BJ0KET9" aria-label="TikTok">
+                        <img src="img/redes/tiktok-brands-solid-full.svg" alt="">
+                    </a>
+                    <a class="social-link" href="https://discord.gg/z9MwnJR7J6" aria-label="Discord">
+                        <img src="img/redes/discord-brands-solid-full.svg" alt="">
+                    </a>
+                </div>
             </header>
+            <div class="text-presentacion">
+                <h1>E-Twilight</h1>
+                <p>Dulce y letal, como un consuelo que llega tarde</p>
+                <a href="https://www.webnovel.com/es/book/37494629608061905?utm_identity=author&utm_entry=inkstone&utm_guid=4509312759&utm_platform=cl">Leer Historia</a>
+            </div>
         </section>
 
-        <!-- Social Links -->
-        <div class="social-links">
-            <a href="https://www.youtube.com/@xpromentalia" class="social-btn" target="_blank" aria-label="YouTube">
-                <i class="fab fa-youtube"></i>
-            </a>
-            <a href="https://www.instagram.com/encantostwilight/" class="social-btn" target="_blank" aria-label="Instagram">
-                <i class="fab fa-instagram"></i>
-            </a>
-            <a href="https://www.twitch.tv/leoyxproleo" class="social-btn" target="_blank" aria-label="Twitch">
-                <i class="fab fa-twitch"></i>
-            </a>
-            <a href="https://www.tiktok.com/@encantostwilight0" class="social-btn" target="_blank" aria-label="TikTok">
-                <i class="fab fa-tiktok"></i>
-            </a>
-            <a href="https://kick.com/etwilight" class="social-btn" target="_blank" aria-label="Kick">
-                <i class="fas fa-play"></i>
-            </a>
-            <a href="https://x.com/XpromentaliaZ_Z" class="social-btn" target="_blank" aria-label="Twitter/X">
-                <i class="fab fa-twitter"></i>
-            </a>
-        </div>
+        <section class="proyectos-actuales">
+            <h2>Proyectos actuales</h2>
+            <article class="caja-proyectos">
+                <img src="img/Inicio/miniatura_juego.gif" alt="juego">
+                <h3>La verdad de la realidad</h3>
+                <p>
+                    La Verdad de la Realidad es un proyecto multimedia ambicioso que busca contar 
+                    una historia seinen de maduración psicológica, donde el verdadero enemigo no 
+                    está afuera, sino dentro. Su mayor fortaleza es también su mayor debilidad: 
+                    su capacidad de empatía en un mundo que nunca se la devolvió.
+                </p>
+                <hr class="linea-caja">
+                <a class="boton-desbloqueado" href="La-verdad-de-la-realidad-v0.3/Juego/index.html">Ingresar</a>
+            </article>
 
-        <!-- Donation Button -->
-        <a button="" class="donation-btn" target="_blank">
-            APOYAR A <br> E-TWILIGHT
-        </a>
+            <article class="caja-proyectos">
+                <img src="img/Inicio/galeria.png" alt="">
+                <h3>Biblioteca Creativa</h3>
+                <p>
+                    La biblioteca creativa es el banco de ideas que tiene E-twilight para construir 
+                    las mejores historias.
+                </p>
+                <hr class="linea-caja">
+                <p class="texto-bloqueado">Contenido bloqueado</p>
+                <p class="texto-bloqueado">No disponible por el momento</p>
+                <button class="boton-bloqueado" type="button" disabled>Bloqueado</button>
+            </article>
 
-        <!-- Search Bar -->
-        <div class="search-container">
-            <input
-                type="text"
-                class="search-bar"
-                placeholder="Buscar proyectos..."
-                data-lang-placeholder="search"
-                aria-label="Search projects"
-            >
-        </div>
+            <article class="caja-proyectos">
+                <img src="img/Inicio/logo_banda.jpg" alt="">
+                <h3>Voice Studio</h3>
+                <p>
+                    Canal de doblaje al español latino de series de anime. Colaboración con talentosos 
+                    actores de voz de la comunidad.
+                </p>
+                <hr class="linea-caja">
+                <p class="texto-bloqueado">Contenido bloqueado</p>
+                <p class="texto-bloqueado">No disponible por el momento</p>
+                <button class="boton-bloqueado" type="button" disabled>Bloqueado</button>
+            </article>
+        </section>
 
-        <!-- Projects Section -->
-        <h2 class="section-title" data-lang="projects-title">PROYECTOS ACTUALES</h2>
-        <div class="projects">
-
-            <!-- RPG Project -->
-            <div class="project-card is-locked">
-                <div class="project-img">
-                    <img src="assets/main/image.png" alt="Próximo juego RPG">
+        <section class="galeria">
+            <h2>Galeria</h2>
+            <div class="caja-galeria">
+                <img src="img/Inicio/galeria/Yareins.png" alt="yarein" data-caption="Yarein">
+                <img src="img/Inicio/galeria/Yarein_Presentacion.png" alt="Presentacion de Yarein" data-caption="Presentacion de Yarein" hidden>
+                <img src="img/Inicio/galeria/yarein_pixel.png" alt="Yarein en pixel" data-caption="Yarein en pixel" hidden>
+                <div class="galeria-controles">
+                    <button class="boton-galeria" type="button" aria-label="Imagen anterior">&lt;</button>
+                    <button class="boton-galeria" type="button" aria-label="Imagen siguiente">&gt;</button>
                 </div>
-                <div class="project-info">
-                    <h3 class="project-title" data-lang="project-1-title">Biblioteca Creativa</h3>
-                    <p class="project-desc" data-lang="project-1-desc">
-                        La biblioteca creativa es el banco de ideas que tiene E-twilight para construir
-                        las mejores historias.
-                    </p>
-                    <div class="locked-overlay" aria-hidden="true">
-                        <div class="locked-message">
-                            <h3 data-lang="locked-title-1">¡Contenido Bloqueado!</h3>
-                            <p data-lang="locked-msg-1">No esta disponible por el Momento</p>
-                            <span class="project-status" data-lang="locked">Bloqueado</span>
+                <p>Yarein</p>
+            </div>
+            <div class="galeria-indicadores" aria-hidden="true"></div>
+        </section>
+
+        <div class="banda-contacto">
+            <section class="banda">
+                <h2 class="titulo-banda">Banda Sonora oficial</h2>
+                <div class="banda-contenido">
+                    <div class="disco-banda" aria-hidden="true"></div>
+                    <div class="banda-informacion">
+                        <h2 class="nombre-banda">The Gold Wolves</h2>
+                        <p class="descripcion-banda">Las canciones que acompañan cada capítulo.</p>
+                        <div class="redes-banda">
+                            <a class="red-banda" href="https://www.youtube.com/channel/UC5OAqqPnlSILikqyyH0f_vA" target="_blank" rel="noopener noreferrer" aria-label="YouTube de The Gold Wolves">
+                                <img src="img/redes/youtube-brands-solid-full.svg" alt="">
+                                <span>YouTube</span>
+                            </a>
+                            <a class="red-banda" href="https://www.bandlab.com/the_gold_wolves" target="_blank" rel="noopener noreferrer" aria-label="BandLab de The Gold Wolves">
+                                <img src="img/redes/music-solid-full.svg" alt="">
+                                <span>BandLab</span>
+                            </a>
+                            <a class="red-banda" href="https://open.spotify.com/intl-es/artist/0OThQ2HYhbCQoPLdARH5Je" target="_blank" rel="noopener noreferrer" aria-label="Spotify de The Gold Wolves">
+                                <img src="img/redes/spotify-brands-solid-full.svg" alt="">
+                                <span>Spotify</span>
+                            </a>
                         </div>
                     </div>
                 </div>
-            </div>
+            </section>
 
-            <!-- Manga Project -->
-            <div class="project-card is-unlocked">
-                <div class="project-img">
-                    <img src="assets/galeria/miniatura_juego.gif" alt="Manga La Verdad de la Realidad">
+            <section class="contacto">
+                <h2>Contacto</h2>
+                <div class="caja-contacto">
+                    <div class="contacto-icono" aria-hidden="true">
+                        <img src="img/redes/envelope-regular-full.svg" alt="">
+                    </div>
+                    <div class="contacto-informacion">
+                        <p class="contacto-mensaje">¿Quieres contactarnos?</p>
+                        <p class="contacto-mensaje2">Comunicate con nosotros a través de Discord.</p>
+                    </div>
+                    <a class="contacto-boton" href="https://discord.com/users/1560825101421776966" aria-label="Contactar por Discord">
+                        <img src="img/redes/discord-brands-solid-full.svg" alt="">
+                        <span>Discord</span>
+                        <span class="contacto-flecha" aria-hidden="true">→</span>
+                    </a>
                 </div>
-                <div class="project-info">
-                    <span class="project-status" data-lang="unlocked">Desbloqueado</span>
-                    <h3 class="project-title" data-lang="project-2-title">La verdad de la Realidad</h3>
-                    <p class="project-desc" data-lang="project-2-desc">
-                        La Verdad de la Realidad es un proyecto multimedia ambicioso que busca
-                        contar una historia seinen de maduración psicológica, donde el verdadero
-                        enemigo no está afuera, sino dentro. Su mayor fortaleza es también su mayor
-                        debilidad: su capacidad de empatía en un mundo que nunca se la devolvió.
-                    </p>
-                    <a class="show-more-btn" href="la_verdad_de_la_realidad/Juego/index.html" data-lang="show-more">Jugar Ahora</a>
-                </div>
-            </div>
+            </section>
+        </div>
 
-            <!-- Fandub Project -->
-            <div class="project-card is-locked">
-                <div class="project-img">
-                    <img src="assets/main/images.jpg" alt="Encantos Voice Studio">
+        <footer class="footer">
+            <div class="footer-contenido">
+                <div class="footer-marca">
+                    <img src="img/Inicio/logo.png" alt="E-Twilight">
+                    <div>
+                        <p class="footer-nombre">E-TWILIGHT</p>
+                        <p class="footer-lema">Creando, compartiendo e inspirando.</p>
+                    </div>
                 </div>
-                <div class="project-info">
-                    <h3 class="project-title" data-lang="project-3-title">Encantos Voice Studio</h3>
-                    <p class="project-desc" data-lang="project-3-desc">
-                        Canal de doblaje al español latino de series de anime.
-                        Colaboración con talentosos actores de voz de la comunidad.
-                    </p>
-                    <div class="locked-overlay" aria-hidden="true">
-                        <div class="locked-message">
-                            <h3 data-lang="locked-title-2">¡Contenido Bloqueado!</h3>
-                            <p data-lang="locked-msg-2">Completa los requisitos para desbloquear este proyecto</p>
-                            <span class="project-status" data-lang="locked">Bloqueado</span>
-                        </div>
+                <div class="footer-redes">
+                    <div class="footer-iconos">
+                        <a href="https://www.youtube.com/@e-twilight" aria-label="YouTube">
+                            <img src="img/redes/youtube-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://www.instagram.com/encantos.twilight/" aria-label="Instagram">
+                            <img src="img/redes/instagram-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://www.tiktok.com/@encantostwilight0?_r=1&_t=ZS-9Bp4BJ0KET9" aria-label="TikTok">
+                            <img src="img/redes/tiktok-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://discord.gg/z9MwnJR7J6" aria-label="Discord">
+                            <img src="img/redes/discord-brands-solid-full.svg" alt="">
+                        </a>
                     </div>
                 </div>
             </div>
-        </div>
-
-        <!-- Gallery -->
-        <h2 class="section-title" data-lang="gallery-title">GALERÍA</h2>
-        <div class="gallery-wrapper">
-            <div class="gallery">
-                <div class="gallery-container">
-                    <div class="gallery-item">
-                        <img src="assets/galeria/bibliotecapng.png" alt="Galería imagen 1" class="gallery-img" data-caption="Biblioteca Creativa">
-                        <div class="gallery-caption" data-lang="gallery-1">Bibliteca creativa</div>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="assets/galeria/Galeria_2.png" alt="Galería imagen 2" class="gallery-img" data-caption="Manga - Realidad sin falsas ilusiones">
-                        <div class="gallery-caption" data-lang="gallery-2">Manga - Realidad sin falsas ilusiones</div>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="assets/galeria/Galeria_3.png" alt="Galería imagen 3" class="gallery-img" data-caption="???">
-                        <div class="gallery-caption" data-lang="gallery-3">???</div>
-                    </div>
-                </div>
-                <div class="gallery-nav">
-                    <button class="prev-btn" aria-label="Imagen anterior"><i class="fas fa-chevron-left"></i></button>
-                    <button class="next-btn" aria-label="Siguiente imagen"><i class="fas fa-chevron-right"></i></button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Collaboration Section -->
-        <!--<h2 class="section-title" data-lang="collab-title">COMUNIDAD Y COLABORACIÓN</h2>
-        <div class="collab-section">
-            <div class="collab-links">
-                <a href="https://discord.gg/3gqw5KeCn9" class="collab-link" target="_blank">
-                    <i class="fab fa-discord"></i>
-                    <p class="collab-name">Discord</p>
-                </a>
-                <a href="https://chat.whatsapp.com/HS4Sh1MqJut9oJtdz7yhH9" class="collab-link" target="_blank">
-                    <i class="fab fa-whatsapp"></i>
-                    <p class="collab-name">WhatsApp</p>
-                </a>
-                <a href="https://zlionx.github.io/E-Twilight.github.io/" class="collab-link" target="_blank">
-                    <i class="fas fa-users"></i>
-                    <p class="collab-name" data-lang="community">Comunidad</p>
-                </a>
-                <a href="https://discord.gg/c9TdMEvrU8" class="collab-link" target="_blank">
-                    <i class="fas fa-handshake"></i>
-                    <p class="collab-name" data-lang="collaborations">Colaboraciones</p>
-                </a>
-            </div>
-        </div>-->
-
-        <!-- Music Section -->
-        <h2 class="section-title" data-lang="music-title-main">BANDA SONORA OFICIAL</h2>
-        <div class="music-collab">
-            <h3 class="music-title">The Gold Wolves</h3>
-            <div class="music-links">
-                <a href="https://www.bandlab.com/the_gold_wolves" class="music-link" target="_blank">
-                    <i class="fas fa-music"></i> BandLab
-                </a>
-                <a href="https://www.youtube.com/channel/UC5OAqqPnlSILikqyyH0f_vA" class="music-link" target="_blank">
-                    <i class="fab fa-youtube"></i> YouTube
-                </a>
-                <a class="music-link" target="_blank">
-                    <i class="fab fa-discord"></i> Discord
-                </a>
-                <a href="https://open.spotify.com/intl-es/artist/0OThQ2HYhbCQoPLdARH5Je" class="music-link" target="_blank">
-                    <i class="fab fa-spotify"></i> Spotify
-                </a>
-            </div>
-        </div>
-
-        <!-- Contact Section -->
-        <h2 class="section-title" data-lang="contact-title">CONTACTO</h2>
-        <div class="contact-info">
-            <p data-lang="contact-text">¿Quieres contactarnos?</p>
-            <a href="https://discord.com/users/1560825101421776966">
-                <i class="fas fa-envelope"></i>
-                Discord: Twilightximen_77207
-            </a>
-        </div>
-
-        <!-- Footer -->
-        <footer>
-            <p data-lang="footer">&copy; 2026 E-Twilight. Todos los derechos reservados.</p>
         </footer>
-        
+
     </main>
-
-    <!-- Gallery Modal -->
-    <div class="modal-overlay" id="galleryModal">
-        <div class="modal-content gallery-modal">
-            <div class="modal-header">
-                <h3 class="modal-title" id="galleryModalTitle"></h3>
-                <button class="modal-close" id="galleryModalClose">&times;</button>
-            </div>
-            <div class="modal-body gallery-modal-body">
-                <img id="galleryModalImg" src="" alt="">
-            </div>
-        </div>
-    </div>
-
+    <script src="js/galeria_inicio.js?v=2" defer></script>
 </body>
-</html>
+</html> 

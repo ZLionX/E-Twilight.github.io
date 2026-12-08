@@ -1,0 +1,10 @@
+LA VERDAD DE LA REALIDAD — versión 0.3
+
+CÓMO JUGAR EN PC
+1. Descomprime este archivo (clic derecho → "Extraer todo").
+2. Entra a la carpeta "Juego" y abre "index.html" con doble clic (Chrome, Edge o Firefox).
+3. No necesita internet ni instalación.
+
+CÓMO JUGAR EN CELULAR
+· Android: descomprime con la app "Archivos" y toca "index.html".
+· iPhone / iPad: guarda el .zip en "Archivos", tócalo para descomprimir y abre "index.html".

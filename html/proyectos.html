@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script async src="../js/analytics.js"></script>
+    <title>Proyectos</title>
+
+    <!--links-->
+    <link rel="stylesheet" href="../css/style.css?v=5">
+    <link rel="stylesheet" href="../css/proyectos.css?v=14">
+    <link rel="stylesheet" href="../css/movil.css?v=2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Sora:wght@400;600;700&display=swap">
+</head>
+
+<body>
+    <main>
+        <section class="portada-pagina">
+            <header class="header">
+            <div class="header-right">
+                <img src="../img/Inicio/logo.png" alt="logo">
+                <p>E-Twilight</p>
+            </div>
+            <nav class="header-center">
+                <a class="text-header" href="../index.html">
+                    <img src="../img/Inicio/svg/house-solid-full.svg" alt="">
+                    <p>Inicio</p>
+                </a>
+                <a class="text-header" href="proyectos.html" aria-current="page">
+                    <img src="../img/Inicio/svg/folder-open-solid-full.svg" alt="">
+                    <p>Proyectos</p>
+                </a>
+                <a class="text-header" href="biblioteca.html">
+                    <img src="../img/Inicio/svg/image-solid-full.svg" alt="">
+                    <p>Biblioteca</p>
+                </a>
+                <a class="text-header" href="comunidad.html">
+                    <img src="../img/Inicio/svg/users-solid-full.svg" alt="">
+                    <p>Comunidad</p>
+                </a>
+            </nav>
+            <div class="header-left">
+                <a class="social-link" href="https://www.instagram.com/encantos.twilight/" aria-label="Instagram">
+                    <img src="../img/redes/instagram-brands-solid-full.svg" alt="">
+                </a>
+                <a class="social-link" href="https://www.tiktok.com/@encantostwilight0?_r=1&_t=ZS-9Bp4BJ0KET9" aria-label="TikTok">
+                    <img src="../img/redes/tiktok-brands-solid-full.svg" alt="">
+                </a>
+                <a class="social-link" href="https://discord.gg/z9MwnJR7J6" aria-label="Discord">
+                    <img src="../img/redes/discord-brands-solid-full.svg" alt="">
+                </a>
+            </div>
+            </header>
+            <div class="text-presentacion">
+                <h1>Proyectos</h1>
+                <p>Echa un vistazo a lo que estamos creando. Comparte y elabora tus propias historias.</p>
+            </div>
+        </section>
+
+        <section class="proyectos-explora" aria-labelledby="titulo-explora">
+            <div class="explora-encabezado">
+                <span aria-hidden="true"></span>
+                <h2 id="titulo-explora">Explora</h2>
+                <span aria-hidden="true"></span>
+            </div>
+
+            <fieldset class="explora-filtros" aria-label="Filtrar proyectos">
+                <div class="filtro-opcion">
+                    <input type="radio" id="filtro-todos" name="filtro-proyectos" checked>
+                    <label for="filtro-todos">Todos</label>
+                </div>
+                <div class="filtro-opcion">
+                    <input type="radio" id="filtro-colaboradores" name="filtro-proyectos">
+                    <label for="filtro-colaboradores">Buscan colaboradores</label>
+                </div>
+                <div class="filtro-opcion">
+                    <input type="radio" id="filtro-desarrollo" name="filtro-proyectos">
+                    <label for="filtro-desarrollo">En desarrollo</label>
+                </div>
+                <div class="filtro-opcion">
+                    <input type="radio" id="filtro-proximamente" name="filtro-proyectos">
+                    <label for="filtro-proximamente">Próximamente</label>
+                </div>
+            </fieldset>
+
+            <div class="proyectos-grid">
+                <article class="proyecto-card proyecto-destacado" data-categorias="colaboradores desarrollo">
+                    <div class="proyecto-portada portada-realidad">
+                        <span class="proyecto-etiqueta">Historia</span>
+                        <p class="portada-titulo">La verdad<br>de la realidad</p>
+                    </div>
+                    <div class="proyecto-contenido">
+                        <h3>La verdad de la realidad</h3>
+                        <p class="proyecto-descripcion">La verdad de la Realidad trata de un grupo de amigos que resuelven misterios y acontecimientos anormales en la ciudad, donde el juego psicológico y la búsqueda de la verdad será el misterio que guarda los sueños.</p>
+                        <p class="proyecto-estado estado-abierto"><span aria-hidden="true"></span> En desarrollo</p>
+                        <ul class="proyecto-etiquetas" aria-label="Perfiles que buscamos">
+                            <li>Escritores</li>
+                            <li>Ilustradores</li>
+                            <li>Creadores de contenido pequeños</li>
+                        </ul>
+                        <details class="proyecto-detalles">
+                            <summary>Ver qué buscamos</summary>
+                            <p>Buscamos escritores, ilustradores y creadores de contenido pequeños que quieran aportar al proyecto.</p>
+                        </details>
+                        <div class="proyecto-acciones">
+                            <a class="proyecto-boton boton-principal" href="https://www.webnovel.com/es/book/37494629608061905?utm_identity=author&utm_entry=inkstone&utm_guid=4509312759&utm_platform=cl">Leer historia <span aria-hidden="true"></span></a>
+                            <a class="proyecto-boton boton-secundario" href="https://discord.com/users/1560825101421776966">Quiero participar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proyecto-card" data-categorias="colaboradores desarrollo">
+                    <div class="proyecto-portada portada-realidad">
+                        <span class="proyecto-etiqueta">Juego</span>
+                        <p class="portada-titulo">La verdad<br>de la realidad</p>
+                    </div>
+                    <div class="proyecto-contenido">
+                        <h3>Novela Visual</h3>
+                        <p class="proyecto-descripcion">Es una adaptación de la novela a través de un juego en busca de nuevos caminos y decisiones que podrías tomar en lugar del canon. Está abierta a ideas de la comunidad y referencias; el límite solo es la imaginación.</p>
+                        <p class="proyecto-estado estado-abierto"><span aria-hidden="true"></span> En desarrollo</p>
+                        <ul class="proyecto-etiquetas" aria-label="Perfiles que buscamos">
+                            <li>Testeo</li>
+                            <li>Ilustradores</li>
+                            <li>Amantes del pixel art</li>
+                        </ul>
+                        <details class="proyecto-detalles">
+                            <summary>Ver qué buscamos</summary>
+                            <p>Buscamos personas que puedan ayudar con el testeo, la ilustración y el pixel art para dar vida a nuevas rutas y decisiones dentro del juego.</p>
+                        </details>
+                        <div class="proyecto-acciones">
+                            <a class="proyecto-boton boton-principal" href="../La-verdad-de-la-realidad-v0.3/Juego/index.html">Jugar <span aria-hidden="true"></span></a>
+                            <a class="proyecto-boton boton-secundario" href="https://discord.com/users/1560825101421776966">Quiero participar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proyecto-card" data-categorias="proximamente">
+                    <div class="proyecto-portada portada-comic">
+                        <span class="proyecto-etiqueta">Cómic</span>
+                        <p class="portada-titulo">La verdad<br>de la realidad</p>
+                    </div>
+                    <div class="proyecto-contenido">
+                        <h3>Comic</h3>
+                        <p class="proyecto-descripcion">Se busca adaptar la historia a un formato más detallado y mejor proyectado a través de un webcómic en donde seguirá la historia canon. Este proyecto busca ver la historia de otra forma y llevar la historia a otro nivel.</p>
+                        <p class="proyecto-estado estado-proximo"><span aria-hidden="true"></span> Próximamente</p>
+                        <div class="proyecto-bloqueado">
+                            <p><span aria-hidden="true">🔒</span> Contenido bloqueado · No disponible por el momento</p>
+                            <button class="proyecto-boton boton-secundario" type="button" disabled>Próximamente</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proyecto-card" data-categorias="proximamente">
+                    <div class="proyecto-portada portada-studio">
+                        <span class="proyecto-etiqueta"><span aria-hidden="true">▣</span> Comunidad</span>
+                        <p class="portada-titulo">Palacio de los Caídos</p>
+                    </div>
+                    <div class="proyecto-contenido">
+                        <h3>Palacio de los Caídos</h3>
+                        <p class="proyecto-descripcion">En este sitio encuentras a gente con todo tipo de talento, tanto como a la gente que le gusta hacer fandubs o hacen dibujos por diversión. Se realizan eventos con series de anime y también de roleplay.</p>
+                        <p class="proyecto-estado estado-proximo"><span aria-hidden="true"></span> Próximamente</p>
+                        <div class="proyecto-bloqueado">
+                            <p><span aria-hidden="true">🔒</span> Contenido bloqueado · No disponible por el momento</p>
+                            <button class="proyecto-boton boton-secundario" type="button" disabled>Próximamente</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proyecto-card" data-categorias="desarrollo proximamente">
+                    <div class="proyecto-portada portada-biblioteca">
+                        <span class="proyecto-etiqueta"><span aria-hidden="true">▰</span> Biblioteca creativa</span>
+                        <p class="portada-titulo">Biblioteca</p>
+                    </div>
+                    <div class="proyecto-contenido">
+                        <h3>Biblioteca Creativa</h3>
+                        <p class="proyecto-descripcion">Si existe un lugar en donde cada idea, desde la más extraña hasta la más original, pueda existir, entonces estará en la Biblioteca Creativa. Se usará para recopilar las mejores ideas que alguien pueda tener y podrán convertirse en historias reales y nuevos proyectos.</p>
+                        <p class="proyecto-estado estado-proximo"><span aria-hidden="true"></span> Próximamente</p>
+                        <div class="proyecto-bloqueado">
+                            <p><span aria-hidden="true">🔒</span> Contenido bloqueado · No disponible por el momento</p>
+                            <button class="proyecto-boton boton-secundario" type="button" disabled>Próximamente</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="proyectos-llamados">
+                <aside class="colaboracion-banner" aria-labelledby="titulo-colaboracion">
+                    <img src="../img/redes/envelope-regular-full.svg" alt="" aria-hidden="true">
+                    <div class="colaboracion-texto">
+                        <h3 id="titulo-colaboracion">¿Quieres colaborar en un proyecto?</h3>
+                        <p>Visita nuestra comunidad y cuéntanos en qué te gustaría ayudar.</p>
+                    </div>
+                    <a class="proyecto-boton boton-principal" href="https://discord.com/users/1560825101421776966">Discord<span aria-hidden="true"></span></a>
+                </aside>
+            </div>
+        </section>
+
+
+        <footer class="footer">
+            <div class="footer-contenido">
+                <div class="footer-marca">
+                    <img src="../img/Inicio/logo.png" alt="E-Twilight">
+                    <div>
+                        <p class="footer-nombre">E-TWILIGHT</p>
+                        <p class="footer-lema">Creando, compartiendo e inspirando.</p>
+                    </div>
+                </div>
+                <div class="footer-redes">
+                    <div class="footer-iconos">
+                        <a href="https://www.youtube.com/@e-twilight" aria-label="YouTube">
+                            <img src="../img/redes/youtube-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://www.instagram.com/encantos.twilight/" aria-label="Instagram">
+                            <img src="../img/redes/instagram-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://www.tiktok.com/@encantostwilight0?_r=1&_t=ZS-9Bp4BJ0KET9" aria-label="TikTok">
+                            <img src="../img/redes/tiktok-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://discord.gg/z9MwnJR7J6" aria-label="Discord">
+                            <img src="../img/redes/discord-brands-solid-full.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script src="../js/proyectos_filtros.js?v=1" defer></script>
+</body>
+</html>

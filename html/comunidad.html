@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script async src="../js/analytics.js"></script>
+    <title>Comunidad | E-Twilight</title>
+
+    <!--Link-->
+    <link rel="stylesheet" href="../css/style.css?v=5">
+    <link rel="stylesheet" href="../css/comunidad.css?v=5">
+    <link rel="stylesheet" href="../css/movil.css?v=2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Sora:wght@400;600;700&display=swap">
+</head>
+
+<body>
+    <main>
+        <section class="portada-pagina comunidad-portada">
+            <header class="header">
+            <div class="header-right">
+                <img src="../img/Inicio/logo.png" alt="logo">
+                <p>E-Twilight</p>
+            </div>
+            <nav class="header-center">
+                <a class="text-header" href="../index.html">
+                    <img src="../img/Inicio/svg/house-solid-full.svg" alt="">
+                    <p>Inicio</p>
+                </a>
+                <a class="text-header" href="proyectos.html">
+                    <img src="../img/Inicio/svg/folder-open-solid-full.svg" alt="">
+                    <p>Proyectos</p>
+                </a>
+                <a class="text-header" href="biblioteca.html">
+                    <img src="../img/Inicio/svg/image-solid-full.svg" alt="">
+                    <p>Biblioteca</p>
+                </a>
+                <a class="text-header" href="comunidad.html" aria-current="page">
+                    <img src="../img/Inicio/svg/users-solid-full.svg" alt="">
+                    <p>Comunidad</p>
+                </a>
+            </nav>
+            <div class="header-left">
+                <a class="social-link" href="https://www.instagram.com/encantos.twilight/" aria-label="Instagram">
+                    <img src="../img/redes/instagram-brands-solid-full.svg" alt="">
+                </a>
+                <a class="social-link" href="https://www.tiktok.com/@encantostwilight0?_r=1&_t=ZS-9Bp4BJ0KET9" aria-label="TikTok">
+                    <img src="../img/redes/tiktok-brands-solid-full.svg" alt="">
+                </a>
+                <a class="social-link" href="" aria-label="Discord">
+                    <img src="../img/redes/discord-brands-solid-full.svg" alt="">
+                </a>
+            </div>
+            </header>
+            <div class="text-presentacion">
+                <h1>Nuestra <span>comunidad</span></h1>
+                <p>Comparte tu opinión, abre un debate o cuéntanos tus teorías sobre las historias de E-Twilight.</p>
+            </div>
+        </section>
+
+        <section class="comunidad-contenido" aria-label="Publicaciones de la comunidad">
+            <form class="publicar-formulario" id="formulario-publicacion">
+                <h2><span aria-hidden="true">✦</span> Publica algo</h2>
+                <div class="publicar-campos">
+                    <label class="solo-lectores" for="apodo-publicacion">Tu apodo</label>
+                    <input id="apodo-publicacion" name="apodo" type="text" maxlength="24" placeholder="Tu apodo" autocomplete="nickname">
+
+                    <label class="solo-lectores" for="tipo-publicacion">Tipo de publicación</label>
+                    <select id="tipo-publicacion" name="tipo">
+                        <option value="Opinión">Opinión</option>
+                        <option value="Debate">Debate</option>
+                        <option value="Teoría">Teoría</option>
+                        <option value="Pregunta">Pregunta</option>
+                    </select>
+                </div>
+                <label class="solo-lectores" for="texto-publicacion">Escribe tu publicación</label>
+                <textarea id="texto-publicacion" name="texto" maxlength="600" placeholder="¿Qué piensas del último capítulo? ¿Quién te cae mejor?" required></textarea>
+                <div class="publicar-pie">
+                    <span id="contador-publicacion" aria-live="polite">0 / 600</span>
+                    <button class="publicar-boton" type="submit" disabled>Publicar</button>
+                </div>
+                <p class="publicar-estado" id="estado-publicacion" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="publicaciones" id="publicaciones" aria-live="polite" aria-relevant="additions removals">
+                <p class="publicaciones-vacias" id="publicaciones-vacias">Todavía no hay publicaciones. ¡Anímate a compartir la primera!</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-contenido">
+                <div class="footer-marca">
+                    <img src="../img/Inicio/logo.png" alt="E-Twilight">
+                    <div>
+                        <p class="footer-nombre">E-TWILIGHT</p>
+                        <p class="footer-lema">Creando, compartiendo e inspirando.</p>
+                    </div>
+                </div>
+                <div class="footer-redes">
+                    <div class="footer-iconos">
+                        <a href="https://www.youtube.com/@e-twilight" aria-label="YouTube">
+                            <img src="../img/redes/youtube-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://www.instagram.com/encantos.twilight/" aria-label="Instagram">
+                            <img src="../img/redes/instagram-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://www.tiktok.com/@encantostwilight0?_r=1&_t=ZS-9Bp4BJ0KET9" aria-label="TikTok">
+                            <img src="../img/redes/tiktok-brands-solid-full.svg" alt="">
+                        </a>
+                        <a href="https://discord.gg/z9MwnJR7J6" aria-label="Discord">
+                            <img src="../img/redes/discord-brands-solid-full.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script src="../js/comentarios.js?v=2" defer></script>
+</body>
+</html>
