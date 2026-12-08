@@ -215,6 +215,10 @@
     background: #000;
 }
 
+.tarjeta-completa .biblioteca-imagen{
+    object-fit: contain;
+}
+
 .galeria-superposicion{
     position: absolute;
     inset: 0;
